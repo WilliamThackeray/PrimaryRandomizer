@@ -1,0 +1,21 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+form input {
+  margin: 0;
+  padding: 5rem 0 5rem 0;
+}
+form [type=submit] {
+  padding: 2rem 3rem;
+}
+form [type=file] {
+  padding: 2rem 3rem;
+  margin: 0;
+}
